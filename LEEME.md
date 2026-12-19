@@ -6,4 +6,4 @@ llave de acceso al repositorio privado de datos, y la llave queda solo en su nav
 Esta carpeta es generada. El código fuente y las pruebas están en el repositorio privado de desarrollo; no edites
 estos archivos a mano.
 
-Versión publicada: construida desde el commit `99ee3db` de la rama de desarrollo.
+Versión publicada: construida desde el commit `b12b892` de la rama de desarrollo.
