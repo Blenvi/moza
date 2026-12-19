@@ -1,0 +1,22 @@
+<svg viewBox="0 0 900 480" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#acdad6"/><stop offset="1" stop-color="#f9efd2"/></linearGradient>
+<g id="lamp"><path d="M0 0V44" stroke="#335654" stroke-width="3"/><circle cy="57" r="12" fill="#ffe8ad"/><path d="M-30 56Q-27 32 0 32Q27 32 30 56Z" fill="#225651"/><path d="M-29 55H29" stroke="#e4a857" stroke-width="4"/></g>
+<g id="plant" stroke="#386851" stroke-width="3" fill="#569573"><path d="M0 0Q-7 -89 -27 -108Q12 -106 0 0Q6 -94 34 -87Q39 -65 0 0Q-24 -55 -43 -58Q-54 -19 0 0Q35 -66 43 -46Q54 -25 0 0"/><path d="M-20 -5H20L15 38H-14Z" fill="#ce774e" stroke="#ad6345"/></g>
+<g id="books"><path d="M0 40H116" stroke-width="8" stroke="#aa7046"/><path d="M6 3V36H19V3Z" fill="#c1644a"/><path d="M20 11V36H36V11Z" fill="#588b76"/><path d="M35 9L42 36H56L48 6Z" fill="#edb04c"/><path d="M76 4V36H96V4Z" fill="#faf4db" stroke="#815a3f" stroke-width="4"/></g>
+</defs>
+<rect width="900" height="480" fill="#ece0c7"/>
+<rect x="129" y="0" width="642" height="233" fill="url(#sky)"/>
+<circle cx="621" cy="63" r="35" fill="#fff2b6"/>
+<path d="M138 66Q158 48 179 53Q210 19 245 51Q279 47 292 66M470 43Q490 15 507 33Q531 15 568 43M663 103Q703 60 743 103" fill="#fff" opacity=".72"/>
+<path d="M130 125L211 103L243 109L336 70L364 85L383 82L534 125L640 95L687 106L759 75V226H130Z" fill="#9fc2af"/>
+<path d="M130 160h35v-35h46v23h32v-52h42v41h51v-29h42v21h62v-15h58v41h30v-40h58v-23h26v33h80v-16h28v28h50v83H130Z" fill="#709f96" opacity=".66"/>
+<path d="M129 0V230H771V0M291 0V230M450 0V230M609 0V230M129 83H771" fill="none" stroke="#faf4df" stroke-width="10"/>
+<path d="M0 238H900V480H0Z" fill="#c1d2bb"/>
+<path d="M0 242H900" stroke="#899f87" stroke-width="8"/>
+<use href="#lamp" x="290"/><use href="#lamp" x="610"/>
+<use href="#books" x="0" y="26"/><use href="#books" x="784" y="100"/>
+<circle cx="831" cy="50" r="28" fill="#fdf5da" stroke="#305652" stroke-width="5"/><path d="M832 32V51L848 57" fill="none" stroke="#305652" stroke-width="3"/>
+<use href="#plant" x="48" y="208"/><use href="#plant" x="853" y="253"/>
+<use href="#plant" x="31" y="391"/><use href="#plant" x="870" y="391"/>
+</svg>
